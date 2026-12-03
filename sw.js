@@ -1,4 +1,4 @@
-const CACHE_NAME = 'prinesther-kg-nursery-report-card-v1';
+const CACHE_NAME = 'prinesther-kg-nursery-report-card-v2';
 const ASSETS = [
   './',
   './index.html',
